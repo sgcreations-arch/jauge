@@ -1,0 +1,10 @@
+{
+  "releve_le": "2026-12-07",
+  "source": "https://claude.com/fr/pricing — prix TTC (TVA 20 %), Pro au mois ; relevé le 07/12/2026",
+  "forfaits": [
+    { "nom": "Free", "prix_mensuel": 0, "cinq_heures": null, "semaine": null, "fable": "absent" },
+    { "nom": "Pro", "prix_mensuel": 21.6, "cinq_heures": 1, "semaine": 1, "fable": "credits" },
+    { "nom": "Max", "prix_mensuel": 108, "cinq_heures": 5, "semaine": 5, "fable": 0.5 },
+    { "nom": "Ultra", "prix_mensuel": 216, "cinq_heures": "sans_limite", "semaine": 10, "fable": 0.5 }
+  ]
+}

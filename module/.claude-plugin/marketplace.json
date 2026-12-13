@@ -1,0 +1,5 @@
+{
+  "name": "jauge",
+  "owner": { "name": "SG Créations" },
+  "plugins": [{ "name": "jauge", "source": "./" }]
+}

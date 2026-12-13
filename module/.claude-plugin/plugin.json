@@ -1,0 +1,6 @@
+{
+  "name": "jauge",
+  "version": "0.1.0",
+  "description": "Mesure le quota Claude toutes les 5 minutes pour l'appli Jauge (barre des menus du Mac)",
+  "types": "./types/index.d.ts"
+}
